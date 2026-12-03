@@ -1,6 +1,6 @@
-# DepM³
+# DepM³: Modality-Agnostic Mixture-of-Experts with Mamba for Depression Detection
 
-**DepM³: Modality-Agnostic Mixture-of-Experts with Mamba for Depression Detection**
+📢 [News] Our paper has been accepted to AAAI 2027!
 
 ---
 
